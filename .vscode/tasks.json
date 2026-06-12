@@ -1,0 +1,26 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Raylib Game",
+            "type": "shell",
+            "command": "g++",
+            "args": [
+                "-std=c++20",
+                "main.cpp",
+                "-o",
+                "game",
+                "-I/opt/homebrew/include",
+                "-L/opt/homebrew/lib",
+                "-lraylib"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [
+                "$gcc"
+            ]
+        }
+    ]
+}
